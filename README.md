@@ -1,5 +1,7 @@
 # Hetzner Cloud Drydock
 
+<a href="#contributors"><img src="https://img.shields.io/badge/all_contributors-0-orange.svg?style=flat-square" alt="All Contributors"></a>
+
 Provisions Kubernetes nodes as Hetzner Cloud servers via the [Hetzner Cloud API](https://docs.hetzner.cloud/).
 
 The deploy form's **template** is the server image (name like `ubuntu-24.04` or a numeric image ID). Servers are created with an auto-created public IPv4 primary IP (that address is what HarborMaster provisions against), labelled with their cluster name. Additional disks beyond the root disk become Hetzner volumes attached to the server.
@@ -60,3 +62,16 @@ Per-node field: `network` (private network name/ID for that node's first interfa
 ## Build & install
 
 Built by `cmd/tools/buildplugins` into `plugins/drydocks/<os>/<arch>/hetzner.hdp` (+ this README as `hetzner.md`) like every in-tree plugin, or upload the binary in the Drydocks view / `harbormaster drydock install`.
+
+
+## Contributors
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
